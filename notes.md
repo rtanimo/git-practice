@@ -5,3 +5,5 @@ Learning:
 - git add
 - git commit
 - git push
+
+Now learning LazyVim!
